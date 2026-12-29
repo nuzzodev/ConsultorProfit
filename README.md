@@ -62,7 +62,7 @@ imágenes y consistencia
 
 ## Requisitos
 
-- Node.js 20.19+ (recomendado 22 LTS)
+- Node.js `^22.22.3 || ^24.15.0 || >=26.0.0` (recomendado Node 24 LTS actualizado)
 - npm 10+
 - PostgreSQL 14+
 - Acceso a una base SQL Server con el esquema del ERP que se quiera consultar
@@ -71,7 +71,7 @@ imágenes y consistencia
 ## Instalación
 
 ```bash
-git clone <url-del-repositorio>
+git clone https://github.com/nuzzodev/consultor-de-precios.git
 cd consultor-de-precios
 npm install
 ```
