@@ -1,0 +1,27 @@
+/* ==========================================
+   CONSULTOR DE PRECIOS — Punto de entrada CSS
+   ==========================================
+   Este archivo SOLO importa. No define estilos.
+   El orden de los @import importa (cascade CSS).
+   ========================================== */
+
+/* 1. Fundaciones — tokens, reset, tipografía base */
+@import './_tokens.css';
+@import './_reset.css';
+@import './_typography.css';
+
+/* 2. Overrides de librerías de terceros */
+@import './vendor/_bootstrap.css';
+@import './vendor/_sweetalert.css';
+
+/* 3. Utilidades propias y helpers */
+@import './_utilities.css';
+@import './_app-shell.css';
+@import './_scrollbar.css';
+@import './_accessibility.css';
+@import './_print.css';
+@import './_badge-variants.css';
+@import './_info-cards.css';
+
+/* 4. Correcciones transversales de tema (siempre al final) */
+@import './_theme-fixes.css';

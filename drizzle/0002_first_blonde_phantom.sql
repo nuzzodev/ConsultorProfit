@@ -1,0 +1,1 @@
+ALTER TABLE "users" ADD COLUMN "font_size" varchar(16) DEFAULT 'base' NOT NULL;

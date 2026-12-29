@@ -1,0 +1,72 @@
+/* ==========================================
+   INFO CARDS — Tarjetas de información
+   ==========================================
+   Bloque reutilizable para mostrar pares
+   label/valor en formato card.
+
+   Usado en: prices/*, users/[id], stock-modal, etc.
+   ========================================== */
+
+/* ============ CARD ============ */
+.info-card {
+  background-color: var(--c-blanco-puro);
+  border: 1px solid var(--c-gris-humo);
+  border-radius: var(--border-radius-md);
+  transition: all var(--transition-base);
+}
+
+.info-card:hover {
+  border-color: var(--c-info);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ============ LABEL ============ */
+.info-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--c-gris-antracita);
+  margin-bottom: 0.2rem;
+  letter-spacing: 0.03em;
+}
+
+/* ============ VALUE ============ */
+.info-value {
+  font-weight: 600;
+  font-size: 1.1rem;
+  color: var(--c-negro-carbon);
+}
+
+/* ============ VARIANTES DE VALOR ============ */
+/* Colores semánticos para valores destacados */
+.info-value--success {
+  color: var(--c-success);
+  font-size: 1.3rem;
+}
+
+.info-value--warning {
+  color: var(--c-primary-dark);
+  font-size: 1.3rem;
+}
+
+.info-value--info {
+  color: var(--c-info);
+  font-size: 1.3rem;
+}
+
+/* ============ SECTION TITLE ============ */
+.section-title {
+  font-weight: 700;
+  color: var(--c-negro-carbon);
+  border-bottom: 2px solid var(--c-gris-humo);
+  padding-bottom: 0.5rem;
+}
+
+/* ============ EDIT SECTION (wrapper de formulario) ============ */
+.edit-section {
+  background-color: var(--c-blanco-hueso);
+  border: 1px solid var(--c-gris-humo);
+  border-radius: var(--border-radius-md);
+  padding: 1.5rem;
+}

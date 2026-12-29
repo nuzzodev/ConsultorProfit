@@ -1,0 +1,160 @@
+/* ==========================================
+   UTILIDADES ATÓMICAS
+   ==========================================
+   Helpers reutilizables en múltiples componentes.
+   Son como las utilidades de Tailwind, pero propias.
+   ========================================== */
+
+/* ============ CURSOR Y HOVER ============ */
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.hover-lift {
+  transition: transform var(--transition-base);
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+}
+
+/* ============ TRUNCATE MULTILÍNEA ============ */
+.text-truncate-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.text-truncate-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* ============ ANIMACIONES ============ */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn var(--transition-slow);
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.slide-in-right {
+  animation: slideInRight var(--transition-slow);
+}
+
+/* ============ LOADING SKELETON ============ */
+.skeleton {
+  display: block;
+  border-radius: var(--border-radius-sm);
+  background: linear-gradient(
+    90deg,
+    var(--skeleton-base) 25%,
+    var(--skeleton-highlight) 50%,
+    var(--skeleton-base) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* ============ LAYOUT HELPERS ============ */
+.page-container {
+  width: 100%;
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+  padding: 1.5rem 1.5rem 3rem;
+}
+
+.page-container--narrow {
+  max-width: 1080px;
+}
+
+@media (max-width: 991.98px) {
+  .page-container {
+    padding: 1.15rem 1rem 5.5rem;
+  }
+}
+
+/* ============ SURFACES ============ */
+.surface-card {
+  background-color: var(--surface-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--border-radius-lg);
+}
+
+.surface-subtle {
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--border-radius-md);
+}
+
+/* ============ TEXTO ============ */
+.text-strong {
+  color: var(--text-strong) !important;
+}
+
+.text-base {
+  color: var(--text-base) !important;
+}
+
+.text-subtle {
+  color: var(--text-muted) !important;
+}
+
+.text-eyebrow {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+/* ============ EMPTY STATE ============ */
+.empty-state {
+  text-align: center;
+  padding: 3.5rem 1rem;
+  border: 1px dashed var(--border-subtle);
+  border-radius: var(--border-radius-lg);
+  background-color: var(--surface-card);
+}
+
+.empty-state__icon {
+  font-size: 2rem;
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+  display: block;
+}
+
+.empty-state__title {
+  color: var(--text-strong);
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}

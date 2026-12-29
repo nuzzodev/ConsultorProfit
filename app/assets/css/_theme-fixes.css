@@ -1,0 +1,201 @@
+/* ==========================================
+   THEME FIXES — Light / Dark
+   ==========================================
+   Correcciones transversales para que el cambio
+   de tema no deje componentes "a medio camino".
+   Solo corrige contraste y superficies; NO cambia
+   la paleta ni la identidad visual de la app.
+   ========================================== */
+
+/* ============ TRANSICIÓN SUAVE DE TEMA ============ */
+body,
+.app-shell,
+.app-sidebar,
+.app-footer,
+.page-header,
+.card,
+.table,
+.form-control,
+.form-select,
+.dropdown-menu,
+.modal-content {
+  transition:
+    background-color var(--transition-base),
+    border-color var(--transition-base),
+    color var(--transition-base);
+}
+
+/* ============ SUPERFICIES EN OSCURO ============ */
+[data-bs-theme='dark'] .card,
+[data-bs-theme='dark'] .modal-content,
+[data-bs-theme='dark'] .dropdown-menu,
+[data-bs-theme='dark'] .offcanvas,
+[data-bs-theme='dark'] .accordion-item,
+[data-bs-theme='dark'] .list-group-item,
+[data-bs-theme='dark'] .popover {
+  background-color: var(--surface-card);
+  border-color: var(--border-subtle);
+  color: var(--text-base);
+}
+
+[data-bs-theme='dark'] .card-header,
+[data-bs-theme='dark'] .card-footer,
+[data-bs-theme='dark'] .modal-header,
+[data-bs-theme='dark'] .modal-footer {
+  background-color: transparent;
+  border-color: var(--border-subtle);
+  color: var(--text-strong);
+}
+
+[data-bs-theme='dark'] .table {
+  --bs-table-bg: transparent;
+  --bs-table-color: var(--text-base);
+  --bs-table-border-color: var(--border-subtle);
+  --bs-table-striped-bg: rgba(255, 255, 255, 0.025);
+  --bs-table-hover-bg: rgba(255, 255, 255, 0.045);
+}
+
+[data-bs-theme='dark'] .table-light,
+[data-bs-theme='dark'] .table > thead.table-light {
+  --bs-table-bg: var(--surface-subtle);
+  --bs-table-color: var(--text-strong);
+  --bs-table-border-color: var(--border-subtle);
+  background-color: var(--surface-subtle);
+}
+
+[data-bs-theme='dark'] .table-light th,
+[data-bs-theme='dark'] .table-light td {
+  background-color: var(--surface-subtle);
+  color: var(--text-strong);
+  border-color: var(--border-subtle);
+}
+
+[data-bs-theme='dark'] .form-control,
+[data-bs-theme='dark'] .form-select,
+[data-bs-theme='dark'] .input-group-text {
+  background-color: var(--surface-card);
+  border-color: var(--border-subtle);
+  color: var(--text-strong);
+}
+
+[data-bs-theme='dark'] .form-control::placeholder {
+  color: var(--text-muted);
+}
+
+[data-bs-theme='dark'] .form-select option {
+  background-color: var(--surface-card);
+  color: var(--text-strong);
+}
+
+[data-bs-theme='dark'] .btn-outline-secondary {
+  --bs-btn-color: var(--text-base);
+  --bs-btn-border-color: var(--border-subtle);
+  --bs-btn-hover-bg: var(--surface-subtle);
+  --bs-btn-hover-border-color: var(--border-strong);
+  --bs-btn-hover-color: var(--text-strong);
+}
+
+[data-bs-theme='dark'] .btn-outline-primary {
+  --bs-btn-color: var(--c-primary);
+  --bs-btn-border-color: rgba(59, 110, 92, 0.45);
+  --bs-btn-hover-bg: rgba(59, 110, 92, 0.12);
+  --bs-btn-hover-border-color: var(--c-primary);
+  --bs-btn-hover-color: var(--c-primary);
+}
+
+[data-bs-theme='dark'] .alert-info {
+  background-color: rgba(96, 165, 250, 0.1);
+  border-color: rgba(96, 165, 250, 0.25);
+  color: #bfdbfe;
+}
+
+[data-bs-theme='dark'] .alert-danger {
+  background-color: rgba(248, 113, 113, 0.1);
+  border-color: rgba(248, 113, 113, 0.25);
+  color: #fecaca;
+}
+
+[data-bs-theme='dark'] .alert-warning {
+  background-color: rgba(251, 191, 36, 0.1);
+  border-color: rgba(251, 191, 36, 0.25);
+  color: #fde68a;
+}
+
+[data-bs-theme='dark'] .alert-success {
+  background-color: rgba(74, 222, 128, 0.1);
+  border-color: rgba(74, 222, 128, 0.25);
+  color: #bbf7d0;
+}
+
+[data-bs-theme='dark'] .alert-secondary {
+  background-color: var(--surface-subtle);
+  border-color: var(--border-subtle);
+  color: var(--text-base);
+}
+
+[data-bs-theme='dark'] .text-bg-light {
+  background-color: var(--surface-subtle) !important;
+  color: var(--text-strong) !important;
+}
+
+[data-bs-theme='dark'] .nav-tabs .nav-link {
+  color: var(--text-muted);
+}
+
+[data-bs-theme='dark'] .nav-tabs .nav-link.active {
+  background-color: transparent;
+  color: var(--text-strong);
+  border-color: transparent transparent var(--c-primary);
+}
+
+[data-bs-theme='dark'] .page-link {
+  background-color: var(--surface-card);
+  border-color: var(--border-subtle);
+  color: var(--text-base);
+}
+
+[data-bs-theme='dark'] .page-item.active .page-link {
+  background-color: var(--c-primary);
+  border-color: var(--c-primary);
+  color: #fff;
+}
+
+[data-bs-theme='dark'] .page-item.disabled .page-link {
+  background-color: var(--surface-subtle);
+  border-color: var(--border-subtle);
+  color: var(--text-muted);
+}
+
+[data-bs-theme='dark'] .vr {
+  background-color: var(--border-subtle);
+}
+
+[data-bs-theme='dark'] hr {
+  border-color: var(--border-subtle);
+  opacity: 1;
+}
+
+[data-bs-theme='dark'] .modal-backdrop.show {
+  opacity: 0.7;
+}
+
+/* ============ CORRECCIONES EN CLARO ============ */
+[data-bs-theme='light'] .card,
+[data-bs-theme='light'] .modal-content,
+[data-bs-theme='light'] .dropdown-menu {
+  background-color: var(--surface-card);
+  color: var(--text-base);
+}
+
+/* Evita que utilidades hardcodeadas rompan el tema oscuro */
+[data-bs-theme='dark'] .bg-white {
+  background-color: var(--surface-card) !important;
+}
+
+[data-bs-theme='dark'] .text-dark {
+  color: var(--text-strong) !important;
+}
+
+[data-bs-theme='dark'] .border-white {
+  border-color: var(--border-subtle) !important;
+}

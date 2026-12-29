@@ -1,0 +1,26 @@
+/* ==========================================
+   PRINT STYLES
+   ==========================================
+   Reglas que se aplican al imprimir (Ctrl+P).
+   Oculta la navegación y limpia el fondo.
+   ========================================== */
+
+@media print {
+  .app-sidebar,
+  .mobile-nav,
+  .app-footer,
+  .drawer-root,
+  .detail-drawer,
+  .drawer-backdrop {
+    display: none !important;
+  }
+
+  body {
+    background-color: white;
+  }
+
+  .app-content {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+}

@@ -1,0 +1,96 @@
+/* ==========================================
+   VARIANTES DE BADGE COMPARTIDAS
+   ========================================== */
+
+/* --- No semánticos --- */
+.badge-code {
+  background-color: var(--c-gris-antracita);
+  /* En light: fondo oscuro + texto blanco. En dark, --c-gris-antracita es claro
+     así que forzamos texto oscuro con --c-blanco-puro (que en dark es oscuro) */
+  color: var(--c-blanco-puro);
+}
+
+.badge-text {
+  background-color: var(--c-gris-humo);
+  color: var(--c-negro-carbon);
+  border: 1px solid var(--c-gris-aluminio);
+}
+
+/* --- Estados semánticos (texto SIEMPRE blanco literal) --- */
+.badge-success {
+  background-color: var(--c-success);
+  color: #ffffff;
+}
+
+.badge-danger {
+  background-color: var(--c-error);
+  color: #ffffff;
+}
+
+.badge-warning {
+  background-color: var(--c-warning);
+  color: #ffffff;
+}
+
+.badge-info {
+  background-color: var(--c-info);
+  color: #ffffff;
+}
+
+/* --- Estados de cuenta (alias semánticos) --- */
+.badge-activo {
+  background-color: var(--c-success);
+  color: #ffffff;
+}
+
+.badge-inactivo {
+  background-color: var(--c-error);
+  color: #ffffff;
+}
+
+/* --- Roles de usuario --- */
+.badge-admin {
+  background-color: var(--c-role-admin);
+  color: #ffffff;
+}
+
+.badge-vendedor {
+  background-color: var(--c-role-vendedor);
+  color: #ffffff;
+}
+
+.badge-consultor {
+  background-color: var(--c-role-consultor);
+  color: #ffffff;
+}
+
+.badge-gestor {
+  background-color: var(--c-role-gestor);
+  color: #ffffff;
+}
+
+.badge-auditor {
+  background-color: var(--c-role-auditor);
+  color: #ffffff;
+}
+
+.badge-cajero {
+  background-color: var(--c-role-cajero);
+  color: #ffffff;
+}
+
+.badge-default {
+  background-color: var(--c-gris-antracita);
+  color: var(--c-blanco-puro);
+}
+
+/* ============ Fix modo oscuro ============ */
+[data-bs-theme='dark'] .badge-default {
+  background-color: var(--c-gris-humo);
+  color: var(--c-negro-carbon);
+}
+
+[data-bs-theme='dark'] .badge-code {
+  background-color: var(--c-gris-humo);
+  color: var(--c-negro-carbon);
+}

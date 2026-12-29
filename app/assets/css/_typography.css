@@ -1,0 +1,38 @@
+/* ==========================================
+   TIPOGRAFÍA BASE
+   ==========================================
+   Estilos por defecto para encabezados y links.
+   Los estilos de tipografía ESPECÍFICOS de un
+   componente van en el componente.
+   ========================================== */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-strong);
+  font-weight: 600;
+  margin-bottom: var(--space-md);
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+}
+
+p {
+  margin-bottom: 0.75rem;
+}
+
+small,
+.text-small {
+  font-size: 0.8125rem;
+}
+
+a {
+  color: var(--c-primary-dark);
+  text-decoration: none;
+  transition: color var(--transition-base);
+}
+
+a:hover {
+  color: var(--c-primary);
+}
+
+::selection {
+  background: rgba(59, 110, 92, 0.18);
+}

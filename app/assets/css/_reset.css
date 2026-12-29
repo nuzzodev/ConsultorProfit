@@ -1,0 +1,47 @@
+/* ==========================================
+   RESET Y BASE
+   ==========================================
+   Normaliza el comportamiento del navegador
+   y establece la base de la app.
+   ========================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+  color-scheme: light;
+}
+
+[data-bs-theme='dark'] {
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-primary);
+  font-size: var(--font-size-base);
+  line-height: 1.55;
+  color: var(--text-base);
+  background-color: var(--surface-page);
+  min-height: 100vh;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-weight: 400;
+}
+
+#__nuxt {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}

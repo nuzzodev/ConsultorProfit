@@ -1,0 +1,24 @@
+/* ==========================================
+   SCROLLBAR PERSONALIZADA
+   ==========================================
+   Afecta globalmente a la app (Chrome/Edge/Safari).
+   Firefox no soporta estos pseudo-elementos todavía.
+   ========================================== */
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--c-gris-humo);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--c-gris-aluminio);
+  border-radius: var(--border-radius-full);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--c-primary);
+}

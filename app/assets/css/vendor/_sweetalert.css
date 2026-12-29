@@ -1,0 +1,57 @@
+/* ==========================================
+   OVERRIDES — SweetAlert2
+   ==========================================
+   Personalizaciones sobre las clases de SweetAlert2.
+   Aísla los cambios para que actualizar SWAL no
+   rompa el diseño.
+   ========================================== */
+
+.swal2-popup {
+  border-radius: var(--border-radius-lg) !important;
+  font-family: var(--font-primary) !important;
+  box-shadow: var(--shadow-xl) !important;
+  background: var(--c-blanco-puro) !important;
+}
+
+.swal2-title {
+  color: var(--c-negro-carbon) !important;
+  font-weight: 700 !important;
+  font-size: 1.5rem !important;
+}
+
+.swal2-html-container {
+  color: var(--c-gris-antracita) !important;
+  font-size: 1rem !important;
+}
+
+.swal2-icon {
+  border-color: var(--c-primary) !important;
+  color: var(--c-primary) !important;
+}
+
+.swal2-icon.swal2-success [class^='swal2-success-line'] {
+  background-color: var(--c-primary) !important;
+}
+
+.swal2-icon.swal2-success .swal2-success-ring {
+  border-color: var(--c-primary) !important;
+}
+
+.swal2-icon.swal2-question {
+  border-color: var(--c-primary) !important;
+  color: var(--c-primary) !important;
+}
+
+.swal2-icon.swal2-warning {
+  border-color: var(--c-warning) !important;
+  color: var(--c-warning) !important;
+}
+
+.swal2-icon.swal2-error {
+  border-color: var(--c-error) !important;
+  color: var(--c-error) !important;
+}
+
+.swal2-timer-progress-bar {
+  background-color: var(--c-primary) !important;
+}
